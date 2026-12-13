@@ -27,7 +27,7 @@ jobs:
       - name: Install system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y git zip unzip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+          sudo apt-get install -y git zip unzip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev cmake libffi-dev libssl-dev lld
 
       - name: Install Buildozer and Cython
         run: |
@@ -40,7 +40,7 @@ jobs:
           path: |
             ~/.buildozer
             .buildozer
-          key: buildozer-mahalle-marketi-${{ runner.os }}-${{ hashFiles('buildozer.spec', 'main.py', 'icon.png') }}
+          key: buildozer-mahalle-marketi-${{ runner.os }}-${{ hashFiles('main.py', 'icon.png') }}
           restore-keys: |
             buildozer-mahalle-marketi-${{ runner.os }}-
 
